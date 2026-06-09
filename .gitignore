@@ -1,0 +1,24 @@
+# RAD Studio / C++ Builder
+__history/
+__recovery/
+Win32/
+Win64/
+Win64x/
+
+# IDE User specifics
+*.local
+*.identcache
+*.tvsconfig
+*.stat
+*.dsk
+
+# Compiled Source
+*.obj
+*.o
+*.tds
+*.dcu
+*.pch
+
+# Executables
+*.exe
+*.dll
